@@ -1,6 +1,6 @@
 # Package descriptions — all
 
-**332 packages** overall — **219 active** on the `main` branch, **113 removed**. *Last included in* is only set for removed packages.
+**333 packages** overall — **220 active** on the `main` branch, **113 removed**. *Last included in* is only set for removed packages.
 
 | Package | Backstage role | Description | Last included in |
 | --- | --- | --- | --- |
@@ -32,6 +32,7 @@
 | `@backstage/cli-module-migrate` | cli-module | CLI module for Backstage CLI |  |
 | `@backstage/cli-module-new` | cli-module | CLI module for Backstage CLI |  |
 | `@backstage/cli-module-package-manager-yarn` | cli-module | CLI module for Yarn package manager commands |  |
+| `@backstage/cli-module-plugin-analyzer` | cli-module | Measure frontend feature entry point sizes |  |
 | `@backstage/cli-module-scaffolder` | cli-module | CLI module for listing and executing software templates |  |
 | `@backstage/cli-module-search` | cli-module | CLI module for searching Backstage content |  |
 | `@backstage/cli-module-test-jest` | cli-module | CLI module for Backstage CLI |  |
