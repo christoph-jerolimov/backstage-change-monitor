@@ -19,7 +19,7 @@ Package,Backstage role,Description
 @backstage/cli-module-config,cli-module,CLI module for Backstage CLI
 @backstage/cli-module-github,cli-module,CLI module for Backstage CLI
 @backstage/cli-module-info,cli-module,CLI module for Backstage CLI
-@backstage/cli-module-lint,cli-module,CLI module for Backstage CLI
+@backstage/cli-module-lint,cli-module,CLI module that provides the repo run lint target for the Backstage CLI
 @backstage/cli-module-maintenance,cli-module,CLI module for Backstage CLI
 @backstage/cli-module-migrate,cli-module,CLI module for Backstage CLI
 @backstage/cli-module-new,cli-module,CLI module for Backstage CLI
