@@ -1,10 +1,10 @@
 # Number of changed packages — all releases
 
-**244 releases**, newest to oldest — each row compares a release with the direct previous release. The `next` release is compared against the latest stable release.
+**244 releases**, newest to oldest — each row compares a release with the direct previous release.
 
 | Release | Compared to | Added | Removed | Upgraded | Unchanged | Major ⚠️ | 0.x Minor ⚠️ | 0.0.x Patch ⚠️ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1.58.0-next.2 | 1.57.4 | 1 | 0 | 198 | 21 | 2 | 14 | 3 |
+| 1.58.0 | 1.57.4 | 5 | 0 | 217 | 2 | 2 | 19 | 5 |
 | 1.57.4 | 1.57.3 | 0 | 0 | 10 | 209 | 0 | 0 | 0 |
 | 1.57.3 | 1.57.2 | 0 | 0 | 2 | 217 | 0 | 0 | 0 |
 | 1.57.2 | 1.57.1 | 0 | 0 | 1 | 218 | 0 | 0 | 0 |

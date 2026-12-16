@@ -1,5 +1,30 @@
 # @backstage-community/plugin-tech-insights
 
+## 1.7.0
+
+### Minor Changes
+
+- 4a85dac: Backstage version bump to v1.57.4
+
+### Patch Changes
+
+- 4a85dac: The scorecards page header and content area, and the entity scorecards content, now use Backstage UI components in place of deprecated core components.
+- Updated dependencies [4a85dac]
+  - @backstage-community/plugin-tech-insights-common@0.13.0
+  - @backstage-community/plugin-tech-insights-react@1.9.0
+
+## 1.6.0
+
+### Minor Changes
+
+- eae9590: Backstage version bump to v1.56.2
+
+### Patch Changes
+
+- Updated dependencies [eae9590]
+  - @backstage-community/plugin-tech-insights-common@0.12.0
+  - @backstage-community/plugin-tech-insights-react@1.8.0
+
 ## 1.5.1
 
 ### Patch Changes

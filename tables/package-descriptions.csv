@@ -4,6 +4,7 @@ Package,Backstage role,Description
 @backstage/backend-defaults,node-library,Backend defaults used by Backstage backend apps
 @backstage/backend-dev-utils,node-library,
 @backstage/backend-dynamic-feature-service,node-library,Backstage dynamic feature service
+@backstage/backend-openapi-test-utils,node-library,Test utilities for validating Backstage backend routers against their OpenAPI specs.
 @backstage/backend-openapi-utils,node-library,OpenAPI typescript support.
 @backstage/backend-plugin-api,node-library,Core API used by Backstage backend plugins
 @backstage/backend-test-utils,node-library,Test helpers library for Backstage backends
@@ -13,16 +14,19 @@ Package,Backstage role,Description
 @backstage/cli-common,node-library,"Common functionality used by cli, backend, and create-app"
 @backstage/cli-defaults,cli-module,Default set of CLI modules for the Backstage CLI
 @backstage/cli-module-actions,cli-module,CLI module for executing distributed actions
+@backstage/cli-module-ai,cli-module,CLI module that installs the AI skills from the Backstage catalog that apply to your repository
 @backstage/cli-module-auth,cli-module,CLI module for Backstage CLI
 @backstage/cli-module-build,cli-module,CLI module for Backstage CLI
 @backstage/cli-module-catalog,cli-module,CLI module for querying and managing the Backstage software catalog
 @backstage/cli-module-config,cli-module,CLI module for Backstage CLI
+@backstage/cli-module-eslint,cli-module,CLI module that provides ESLint linting commands for the Backstage CLI
 @backstage/cli-module-github,cli-module,CLI module for Backstage CLI
 @backstage/cli-module-info,cli-module,CLI module for Backstage CLI
 @backstage/cli-module-lint,cli-module,CLI module that provides the repo run lint target for the Backstage CLI
 @backstage/cli-module-maintenance,cli-module,CLI module for Backstage CLI
 @backstage/cli-module-migrate,cli-module,CLI module for Backstage CLI
 @backstage/cli-module-new,cli-module,CLI module for Backstage CLI
+@backstage/cli-module-oxlint,cli-module,CLI module for oxlint integration in Backstage CLI
 @backstage/cli-module-package-manager-yarn,cli-module,CLI module for Yarn package manager commands
 @backstage/cli-module-plugin-analyzer,cli-module,Measure frontend feature entry point sizes
 @backstage/cli-module-scaffolder,cli-module,CLI module for listing and executing software templates
