@@ -1,9 +1,10 @@
 # Number of changed packages — all minor releases
 
-**59 releases**, newest to oldest — each row compares a release with the direct previous minor release. Each minor release is represented by the latest patch of its minor line.
+**60 releases**, newest to oldest — each row compares a release with the direct previous minor release. Each minor release is represented by the latest patch of its minor line. The `next` release is compared against the latest stable release.
 
 | Release | Compared to | Added | Removed | Upgraded | Unchanged | Major ⚠️ | 0.x Minor ⚠️ | 0.0.x Patch ⚠️ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.59.0-next.0 | 1.58.0 | 2 | 0 | 185 | 39 | 2 | 1 | 2 |
 | 1.58.0 | 1.57.4 | 5 | 0 | 217 | 2 | 2 | 19 | 5 |
 | 1.57.4 | 1.56.7 | 3 | 0 | 212 | 4 | 8 | 12 | 5 |
 | 1.56.7 | 1.55.5 | 4 | 0 | 204 | 8 | 0 | 5 | 5 |

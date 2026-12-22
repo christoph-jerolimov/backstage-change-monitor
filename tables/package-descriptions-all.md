@@ -1,6 +1,6 @@
 # Package descriptions — all
 
-**337 packages** overall — **224 active** on the `main` branch, **113 removed**. *Last included in* is only set for removed packages.
+**339 packages** overall — **226 active** on the `main` branch, **113 removed**. *Last included in* is only set for removed packages.
 
 | Package | Backstage role | Description | Last included in |
 | --- | --- | --- | --- |
@@ -37,6 +37,7 @@
 | `@backstage/cli-module-oxlint` | cli-module | CLI module for oxlint integration in Backstage CLI |  |
 | `@backstage/cli-module-package-manager-yarn` | cli-module | CLI module for Yarn package manager commands |  |
 | `@backstage/cli-module-plugin-analyzer` | cli-module | Measure frontend feature entry point sizes |  |
+| `@backstage/cli-module-report-api` | cli-module | CLI module for generating Backstage API, CLI and SQL reports |  |
 | `@backstage/cli-module-scaffolder` | cli-module | CLI module for listing and executing software templates |  |
 | `@backstage/cli-module-search` | cli-module | CLI module for searching Backstage content |  |
 | `@backstage/cli-module-test-jest` | cli-module | CLI module for Backstage CLI |  |
@@ -333,6 +334,7 @@
 | `@backstage/plugin-xcmetrics` | frontend-plugin | A Backstage plugin that shows XCode build metrics for your components | 1.26.5 |
 | `@backstage/release-manifests` | common-library | Helper library for receiving release manifests |  |
 | `@backstage/repo-tools` | cli | CLI for Backstage repo tooling |  |
+| `@backstage/repo-tools-defaults` | cli-module | Default set of CLI modules for the Backstage repo tools CLI |  |
 | `@backstage/search-common` | common-library | No longer maintained. Use @backstage/plugin-search-common instead. | 1.2.2 |
 | `@backstage/techdocs-common` | node-library | No longer maintained. Use @backstage/plugin-techdocs-node instead. | 1.2.2 |
 | `@backstage/test-utils` | web-library | Utilities to test Backstage plugins and apps. |  |
