@@ -1,6 +1,6 @@
 # Package descriptions — all
 
-**339 packages** overall — **226 active** on the `main` branch, **113 removed**. *Last included in* is only set for removed packages.
+**340 packages** overall — **227 active** on the `main` branch, **113 removed**. *Last included in* is only set for removed packages.
 
 | Package | Backstage role | Description | Last included in |
 | --- | --- | --- | --- |
@@ -341,5 +341,6 @@
 | `@backstage/theme` | web-library | material-ui theme for use with Backstage. |  |
 | `@backstage/types` | common-library | Common TypeScript types used within Backstage |  |
 | `@backstage/ui` | web-library |  |  |
+| `@backstage/ui-devx` | web-library |  |  |
 | `@backstage/version-bridge` | web-library | Utilities used by @backstage packages to support multiple concurrent versions |  |
 | `@techdocs/cli` | cli | Utility CLI for managing TechDocs sites in Backstage. |  |

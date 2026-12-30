@@ -1,6 +1,6 @@
 # Package descriptions
 
-**226 packages** active on the `main` branch.
+**227 packages** active on the `main` branch.
 
 | Package | Backstage role | Description |
 | --- | --- | --- |
@@ -228,5 +228,6 @@
 | `@backstage/theme` | web-library | material-ui theme for use with Backstage. |
 | `@backstage/types` | common-library | Common TypeScript types used within Backstage |
 | `@backstage/ui` | web-library |  |
+| `@backstage/ui-devx` | web-library |  |
 | `@backstage/version-bridge` | web-library | Utilities used by @backstage packages to support multiple concurrent versions |
 | `@techdocs/cli` | cli | Utility CLI for managing TechDocs sites in Backstage. |
