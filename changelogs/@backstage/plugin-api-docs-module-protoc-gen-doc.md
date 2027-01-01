@@ -1,5 +1,9 @@
 # @backstage/plugin-api-docs-module-protoc-gen-doc
 
+> [!WARNING]
+> **DEPRECATED**: This package is no longer part of the Backstage `main` branch.
+> The last Backstage release that included it was **1.59.0-next.1**.
+
 ## 0.1.12
 
 ### Patch Changes

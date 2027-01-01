@@ -1,6 +1,6 @@
 # Package descriptions
 
-**227 packages** active on the `main` branch.
+**226 packages** active on the `main` branch.
 
 | Package | Backstage role | Description |
 | --- | --- | --- |
@@ -67,7 +67,6 @@
 | `@backstage/integration-react` | web-library | Frontend package for managing integrations towards external systems |
 | `@backstage/module-federation-common` | common-library | Helper library for module federation |
 | `@backstage/plugin-api-docs` | frontend-plugin | A Backstage plugin that helps represent API entities in the frontend |
-| `@backstage/plugin-api-docs-module-protoc-gen-doc` | frontend-plugin-module | Additional functionalities for the api-docs plugin that renders the output of the protoc-gen-doc |
 | `@backstage/plugin-app` | frontend-plugin |  |
 | `@backstage/plugin-app-backend` | backend-plugin | A Backstage backend plugin that serves the Backstage frontend app |
 | `@backstage/plugin-app-module-user-settings` | frontend-plugin-module | Registers user-settings features into the app. |

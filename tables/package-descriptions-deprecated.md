@@ -1,6 +1,6 @@
 # Package descriptions — deprecated
 
-**113 packages** removed from the `main` branch — *Last included in* names the last release that included them.
+**114 packages** removed from the `main` branch — *Last included in* names the last release that included them.
 
 | Package | Backstage role | Description | Last included in |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | `@backstage/plugin-analytics-module-ga4` | frontend-plugin-module |  | 1.26.5 |
 | `@backstage/plugin-analytics-module-newrelic-browser` | frontend-plugin-module |  | 1.26.5 |
 | `@backstage/plugin-apache-airflow` | frontend-plugin |  | 1.26.5 |
+| `@backstage/plugin-api-docs-module-protoc-gen-doc` | frontend-plugin-module | Additional functionalities for the api-docs plugin that renders the output of the protoc-gen-doc | 1.59.0-next.1 |
 | `@backstage/plugin-apollo-explorer` | frontend-plugin |  | 1.26.5 |
 | `@backstage/plugin-azure-devops` | frontend-plugin |  | 1.26.5 |
 | `@backstage/plugin-azure-devops-backend` | backend-plugin |  | 1.26.5 |

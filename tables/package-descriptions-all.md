@@ -1,6 +1,6 @@
 # Package descriptions — all
 
-**340 packages** overall — **227 active** on the `main` branch, **113 removed**. *Last included in* is only set for removed packages.
+**340 packages** overall — **226 active** on the `main` branch, **114 removed**. *Last included in* is only set for removed packages.
 
 | Package | Backstage role | Description | Last included in |
 | --- | --- | --- | --- |
@@ -81,7 +81,7 @@
 | `@backstage/plugin-analytics-module-newrelic-browser` | frontend-plugin-module |  | 1.26.5 |
 | `@backstage/plugin-apache-airflow` | frontend-plugin |  | 1.26.5 |
 | `@backstage/plugin-api-docs` | frontend-plugin | A Backstage plugin that helps represent API entities in the frontend |  |
-| `@backstage/plugin-api-docs-module-protoc-gen-doc` | frontend-plugin-module | Additional functionalities for the api-docs plugin that renders the output of the protoc-gen-doc |  |
+| `@backstage/plugin-api-docs-module-protoc-gen-doc` | frontend-plugin-module | Additional functionalities for the api-docs plugin that renders the output of the protoc-gen-doc | 1.59.0-next.1 |
 | `@backstage/plugin-apollo-explorer` | frontend-plugin |  | 1.26.5 |
 | `@backstage/plugin-app` | frontend-plugin |  |  |
 | `@backstage/plugin-app-backend` | backend-plugin | A Backstage backend plugin that serves the Backstage frontend app |  |
